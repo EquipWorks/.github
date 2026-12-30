@@ -39,7 +39,7 @@ Looking for one tool only? Church4Christ also comes in single-feature editions: 
 - [**Mustard Seed Chinese**](https://apps.apple.com/us/app/id6760686942): children learn Chinese with the Bible. For iPhone.
 - [**Spiritual Growth Garden**](https://spiritualgrowthgarden.com): Bible-based self-assessments for believers. The web version includes Gospel Sharing Dojo, for rehearsing a faith conversation.
 
-These projects were built by EquipWorks convener Leo Song. Each keeps its own brand, repository, data, and license.
+These projects were built by EquipWorks founder Leo Song. Each keeps its own brand, repository, data, and license.
 
 ### Take part
 
